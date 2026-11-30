@@ -1,0 +1,26 @@
+code {
+  font-family: 'JetBrains Mono Variable', monospace;
+}
+
+body {
+  background-color: #2D302B;
+}
+
+h1 {
+  font-family: monospace;
+  color: white;
+  text-align: center;
+  font-size:30px;
+  border-bottom: 2px solid #464339;
+  padding-bottom: 8px;
+}
+
+p {
+  font-family: monospace;
+  color: white;
+  font-size: 20px;
+}
+
+a {
+    color: #D6C9A4;
+}
