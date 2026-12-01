@@ -1,27 +1,23 @@
-body {
+about {
     background-color: rgb(188, 255, 188);
     font-family: Arial, sans-serif;
     text-align: center;
-    padding: 20px;
+    padding: 50px;
 }
 
-.name {
+name {
     font-size: 35px;
     padding-bottom: 10px;
+    font-weight: bold;
 }
 
-.details {
-    font-size: 22px;
-}
-
-.details-link {
+details {
     font-size: 18px;
     color: rgb(166, 0, 255);
     text-decoration: none;
 }
 
-.details-back {
-    font-size: 25px;
-    color: red;
-    text-decoration: none;
+hobby, movie, music {
+    padding-top: 25px;
+    display : block;
 }
