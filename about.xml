@@ -1,11 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="pavich-dev.css"?>
+
 <about>
     <name>Pattarasak Nawalerdpreecha</name>
+
     <details>
-        <hobby>Hobby: play osu</hobby>
-        <movie>Movie: jujutsu zero the movie</movie>
-        <music>Music: petals Feat.orangester</music>
-        <back>Back</back>
+        <hobby>
+            Hobby:
+            <a xmlns="http://www.w3.org/1999/xhtml" href="https://osu.ppy.sh/">
+                play osu
+            </a>
+        </hobby>
+
+        <movie>
+            Movie:
+            <a xmlns="http://www.w3.org/1999/xhtml" href="https://www.google.com/search?q=jujutsu+zero+movie">
+                jujutsu zero the movie
+            </a>
+        </movie>
+
+        <music>
+            Music:
+            <a xmlns="http://www.w3.org/1999/xhtml" href="https://music.youtube.com/search?q=Petals+Orangestar">
+                petals Feat.orangester
+            </a>
+        </music>
+
+        <back>
+            <a xmlns="http://www.w3.org/1999/xhtml" href="https://pavich7.github.io/SoftDev2-Webpages/company/">
+                Back
+            </a>
+        </back>
     </details>
 </about>
